@@ -1,6 +1,6 @@
 <div align="center">
   <picture>
-  <img src="https://github.com/Scuderia-DIIEM/Scuderia-DIIEM.github.io/blob/main/imgs/MantaSDR3_bianco.png?raw=true" width=150 height=150>
+  <img src="https://github.com/Scuderia-DIIEM/Scuderia-DIIEM.github.io/blob/main/imgs/MantaSDR3_bianco.png?raw=true" width=100 height=100>
   </picture>
 </div>
 
@@ -13,9 +13,10 @@
 👋👋 Benvenuto sulla nostra github Organisation
 
 I nostri progetti includono : 
-  - ROV
-  - float
-  - arm
+  - **ROV** : Remotely Operated Vehicle subacqueo
+  - **FLOAT** : modulo galleggiante 
+  - **ARM** : braccio robotico
+  - **Ground Station** : Sistema di controllo e supervisione da terra,
 
  
  Trovi tutte le informazioni sul nostro 🌐[sito](https://scuderia.diiem.uniroma3.it/).
