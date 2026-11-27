@@ -1,6 +1,6 @@
 <div align="center">
   <picture>
-  <img src="https://github.com/Scuderia-DIIEM/Scuderia-DIIEM.github.io/blob/main/imgs/MantaSDR3_bianco.png?raw=true" width=100 height=100>
+  <img src="https://github.com/Scuderia-DIIEM/.github/blob/main/MantaSDR3_bianco.png?raw=true" width=100 height=100>
   </picture>
 </div>
 
